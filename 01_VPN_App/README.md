@@ -1,4 +1,5 @@
 
+```markdown
 # 🔒 Project 01: Custom VPN Application
 
 ## 📝 Description
@@ -17,3 +18,4 @@ A secure and fast VPN application designed to protect user privacy and bypass ne
 
 ## 📌 How it works
 (This section will be updated with code and architecture details as I build it).
+```
