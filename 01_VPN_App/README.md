@@ -30,7 +30,7 @@ A secure and fast VPN application designed to protect user privacy and bypass ne
 উদ্দেশ্য ছিল VPN বাস্তবে কীভাবে কাজ করে তা হাতে-কলমে দেখা।
 
 ## 🛠️ ব্যবহৃত টুল
-- টুল/ওয়েবসাইট: https://devyasin.online/ (টুলটির নির্মাতা: *নির্মাতার নাম এখানে লিখুন*)
+- টুল/ওয়েবসাইট: https://devyasin.online/ 
 - ডিভাইস: Android স্মার্টফোন
 
 ## 🧪 টেস্টের ফলাফল
